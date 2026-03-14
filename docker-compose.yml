@@ -1,0 +1,9 @@
+services:
+  ai-router:
+    build: .
+    container_name: ai-router-service
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    command: node index.js "${MESSAGE}"
